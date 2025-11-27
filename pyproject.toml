@@ -1,14 +1,13 @@
 [project]
 name = "z-image"
 version = "0.1.0"
-description = "Add your description here"
+description = "Z-Image is a powerful and highly efficient image generation model with 6B parameters."
 readme = "README.md"
 requires-python = ">=3.10"
-dependencies = [
-    "diffusers",
-    "torch>=2.9.1",
-    "transformers>=4.57.3",
-]
+dependencies = ["diffusers", "torch>=2.9.1", "transformers>=4.57.3"]
+
+[project.urls]
+HomePage = "https://github.com/Tongyi-MAI/Z-Image"
 
 [tool.uv.sources]
 diffusers = { git = "https://github.com/huggingface/diffusers" }
